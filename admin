@@ -1,0 +1,21 @@
+#project using elif and nested if statements to determine admission eligibility based on age and test scores
+age = int(input("Enter your age: "))
+if age > 18 and age <= 25:
+    print("You are eligible to apply for admission.")
+    test_score = int(input("Enter your test score (out of 100): "))
+    if test_score >= 90:
+        print("Admission Successful!")
+    elif test_score < 90 and test_score >= 80:
+        print("you need to pay 1 lakh for admission.")
+    elif test_score < 80 and test_score >= 70:
+        print("you need to pay 2 lakh for admission.")  
+    elif test_score < 70 and test_score >= 60:
+        print("you need to pay 3 lakh for admission.")
+    elif test_score < 60 and test_score >= 50:
+        print("you need to pay 5 lakh for admission.")
+    elif test_score < 50 and test_score >= 35:
+        print("you need to pay 8 lakh for admission.")
+    else:
+        print("you are not eligible for admission.")
+else:
+    print("You are not eligible for admission due to your age.")
